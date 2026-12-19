@@ -1,0 +1,19 @@
+# Android/Gradle build outputs
+build/
+out/
+.gradle/
+.kotlin/
+*.apk
+local.properties
+
+# Local signing material
+keys/
+
+# Third-party binaries are placed in libs/ locally and intentionally not tracked
+libs/*.jar
+
+# IDE and tooling cache
+.idea/
+*.iml
+tools/__pycache__/
+*.pyc
