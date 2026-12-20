@@ -2,7 +2,6 @@
 
 一个面向 HyperOS 的 LSPosed 模块：接管或监听小米原生「超级岛」事件，把它们桥接到星流「星河岛」显示。
 
-> 这是早期的事件接入 / 星流桥接模块，不是后来专注于「小米超级岛 iOS 化」外观和动画的模块。
 
 项目地址：<https://github.com/Aurora-dotcom/SuperIslandEventAccess>
 
